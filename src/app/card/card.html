@@ -1,0 +1,10 @@
+<div class="card">
+  <img [src]="user.image" alt="Image of {{ user.title }}" />
+  <h2>Hello {{ user.title }}</h2>
+  <p>Age : {{ user.age }}</p>
+  <input type="text" [(ngModel)]="user.quote" placeholder="Entrez une citation" />
+  <br />
+  <blockquote>{{ user.quote }}</blockquote>
+  <br />
+  <button (click)="onButtonClick()">Click me</button>
+</div>
